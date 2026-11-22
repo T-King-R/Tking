@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/db.ts","./src/main.tsx","./src/types.ts","./src/components/wordcard.tsx","./src/lib/quiz.ts","./src/lib/srs.ts","./src/lib/stats.ts","./src/lib/tts.ts","./src/lib/__tests__/core.test.ts","./src/pages/practice.tsx","./src/pages/stats.tsx","./src/pages/today.tsx","./src/pages/vocabulary.tsx"],"version":"5.9.3"}

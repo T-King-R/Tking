@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CET词侠</string>
+    <string name="title_activity_main">CET词侠</string>
+    <string name="package_name">com.example.cetvocab</string>
+    <string name="custom_url_scheme">com.example.cetvocab</string>
+</resources>
