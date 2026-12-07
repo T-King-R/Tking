@@ -5,7 +5,7 @@
 # REPO 格式：https://github.com/<你的用户名>/<仓库名>.git
 # （仓库需在 GitHub 网页上先创建为 Public 公开仓库，Actions 免费额度内构建，不花钱）
 
-REPO=""
+REPO="https://github.com/T-King-R/Tking.git"
 
 set -e
 cd "$(dirname "$0")"
